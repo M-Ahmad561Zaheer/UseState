@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 
-/*function ProductList() {
+function ProductList() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
@@ -14,7 +14,7 @@ import React, { useState, useEffect } from "react";
     <div style={{ padding: "20px", fontFamily: "Arial" }}>
       <h2>🛍️ Product List</h2>
 
-      <table border="1" cellPadding="8" cellSpacing="0">
+      <table border="1" cellPadding="8" cellSpacing="0" style={{ width: "100%" }}>
         <thead>
           <tr style={{ background: "#f0f0f0" }}>
             <th>ID</th>
@@ -48,7 +48,9 @@ import React, { useState, useEffect } from "react";
             ))
           ) : (
             <tr>
-              <td colSpan="7">Loading...</td>
+              <td colSpan="7" style={{ textAlign: "center" }}>
+                Loading...
+              </td>
             </tr>
           )}
         </tbody>
@@ -57,17 +59,13 @@ import React, { useState, useEffect } from "react";
   );
 }
 
-export default ProductList;
-
-
-
 function App() {
   const handleOpen = () => {
-    // Option 1: Same tab me open hoga
-    //window.location.href = "http://20.196.25.19/AiraxSol/Dashboard/ShowScreen";
+    // Option 1: Same tab
+    // window.location.href = "http://20.196.25.19/AiraxSol/Dashboard/ShowScreen";
 
-    // Option 2: (Optional) Agar nayi tab me kholna chaho:
-     window.open("http://20.196.25.19/AiraxSol/Dashboard/ShowScreen", "_blank");
+    // Option 2: New tab
+    window.open("http://20.196.25.19/AiraxSol/Dashboard/ShowScreen", "_blank");
   };
 
   return (
@@ -82,17 +80,16 @@ function App() {
           border: "none",
           borderRadius: "5px",
           cursor: "pointer",
+          marginBottom: "30px",
         }}
       >
         Go to Login Page
       </button>
+
+      {/* Product list shown below the button */}
+      <ProductList />
     </div>
   );
 }
 
-export default App;*/
-
-
-const handle  = () =>{
-  
-}
+export default App;
